@@ -68,7 +68,7 @@ Yes, at [discord.me/ecency](https://discord.me/ecency). For faster support, use 
 
 ### Why does the Ecency logo look different today?
 
-Around some celebrations, such as New Year, Christmas or Black Friday, the logo on the web wears a special look for a few days, then goes back. Which celebrations you see depends on your region and language. In the mobile app, the app icon can do the same: see **App icon** in [Settings](/ecency/settings/#general).
+Around some celebrations, such as New Year, Christmas or Black Friday, the logo on the web wears a special look for a few days, then goes back. Which celebrations you see depends on your region and language. In the mobile app, the app icon can do the same: see **App icon** in [Settings](/ecency/settings/#app-icon).
 
 ## Accounts and security
 

@@ -45,7 +45,7 @@ Ecency hides content behind a warning when community moderators muted it, when i
 
 ### "This post is from a low-reputation account and contains an unverified outbound link."
 
-This banner shows on a post when the author's reputation is still low and the post links to an outside website. Links to Hive apps and image links don't count. The post page stays readable with the banner on top. In feeds, the post's preview is dimmed with **Low reputation account with an unverified outbound link, Reveal content** until the reader clicks to reveal it. To remove the warning, edit the post and take out the external link, or keep building your reputation: the warning stops once it has grown enough. See [Reputation](/common/reputation/#why-does-my-post-show-a-warning-about-an-outbound-link).
+On the web, this banner shows on a post when the author's reputation is still low and the post links to an outside website. Links to Hive apps and image links don't count. The post page stays readable with the banner on top. In feeds, the post's preview is dimmed with **Low reputation account with an unverified outbound link, Reveal content** until the reader clicks to reveal it. In the mobile app, the feed card is dimmed with **Low reputation account with an unverified outbound link** and readers tap to reveal it. To remove the warning, edit the post and take out the external link, or keep building your reputation: the warning stops once it has grown enough. See [Reputation](/common/reputation/#why-does-my-post-show-a-warning-about-an-outbound-link).
 
 ### The payout amount is crossed out
 
