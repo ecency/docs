@@ -182,7 +182,7 @@ Payload fields:
 |---|---|
 | `to` | Recipient address |
 | `amount` | Amount as a decimal string |
-| `expectedFrom` | Optional. EVM, BTC (SDK 2.9.0+) and SOL (SDK 2.10.0+). The address the user linked. If the active MetaMask account is a different address, the send is blocked so funds never leave the wrong account. |
+| `expectedFrom` | Optional. EVM, BTC (SDK 2.9.0+) and SOL (SDK 2.10.0+). The address the user linked, so funds never leave the wrong account. EVM and BTC block the send when the active MetaMask account is a different address. SOL sends from that address when MetaMask holds it, and blocks the send when it doesn't. |
 
 The result is `{ txHash, currency }`. On success, cached external balances are invalidated.
 
