@@ -19,7 +19,7 @@ Posts from new accounts are not indexed by search engines (they carry a `noindex
 
 ## Why does my post show a warning about an outbound link?
 
-Readers see **This post is from a low-reputation account and contains an unverified outbound link. Be cautious before clicking external links.** when the author's reputation is below 30 and the post links to an outside website. The post is not hidden. The warning goes away when you edit the post to remove the external link, or once your reputation reaches 30.
+Readers see **This post is from a low-reputation account and contains an unverified outbound link. Be cautious before clicking external links.** when the author's reputation is still low and the post links to an outside website (links to Hive apps and image links don't count). The post page stays readable with the warning on top, while feeds show a dimmed preview until the reader reveals it. The warning goes away when you edit the post to remove the external link, or once your reputation has grown enough.
 
 ## Why is my reputation score going down?
 

@@ -13,7 +13,7 @@ Resource Credits (RC) power every Hive transaction. When they run low, you may b
 
 Ecency also shows a warning next to the publish, comment and vote buttons when your RC is probably too low for that action to go through.
 
-The RC level is a percentage of your own maximum, not an amount. A new account with little Hive Power can show 100% and still not have enough RC for a post. Trust the estimate on the **Resource Credits** panel: 0 posts means the pool is too small to post. See [RC is 100% but I still can't post](/hive/resource-credits/#rc-is-100-but-i-still-cant-post).
+The RC level is a percentage of your own maximum, not an amount. A new account with little Hive Power can show 100% and still not have enough RC for a post. Check **Posts / Comments** on the **Resource Credits** panel: a low number like 0 or 1 means a full post may not go through. See [RC is 100% but I still can't post](/hive/resource-credits/#rc-is-100-but-i-still-cant-post).
 
 ## Fast ways to restore RC
 
