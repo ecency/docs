@@ -6,7 +6,7 @@ description: Manage ETH, BNB, SOL and BTC wallets alongside your Hive balances i
 import Screenshot from "../../../../components/visuals/Screenshot.astro";
 import shotSetupExternalWallets from "../../../../assets/screens/setup-external-wallets.webp";
 
-Ecency supports external wallets for **BTC**, **ETH**, **BNB** and **SOL** so you can monitor balances next to your Hive assets. Sending transfers works for all four once MetaMask is linked.
+Ecency supports external wallets for **BTC**, **ETH**, **BNB** and **SOL** so you can monitor balances next to your Hive assets. Sending transfers works for all four when you are logged in to Ecency with MetaMask.
 
 > **What changed:** Ecency previously supported TRON, TON and APT wallets and used seed phrases to generate addresses. The wallet system now uses **MetaMask** for address discovery, key management and transaction signing. If you have funds in a wallet created with a seed phrase, see the [seed phrase migration guide](/guides/seed-phrase-migration/) to move them to an external wallet.
 
@@ -16,18 +16,18 @@ Ecency supports external wallets for **BTC**, **ETH**, **BNB** and **SOL** so yo
 
 There are two ways to add external wallet addresses to your Ecency account:
 
-<Screenshot src={shotSetupExternalWallets} alt="The Link your crypto wallets page with two options, Link MetaMask and Watch Wallet" caption="Link MetaMask to send and receive. Watch Wallet only shows balances." />
+<Screenshot src={shotSetupExternalWallets} alt="The Link your crypto wallets page with two options, Link MetaMask and Watch Wallet" caption="Link MetaMask to send and receive. Watch Wallet shows balances and your receive address, without sending." />
 
 
 ### Link MetaMask (recommended)
 
 1. Open your **Wallet** and click **Get Started** on the **Link your crypto wallets** card, or go to [ecency.com/wallet/setup-external](https://ecency.com/wallet/setup-external).
 2. Choose **Link MetaMask**.
-3. MetaMask will discover your BTC, ETH, BNB and SOL addresses automatically.
+3. MetaMask finds your BTC, ETH, BNB and SOL addresses automatically, for each chain it has an account on.
 4. The Hive Snap is installed to derive Hive keys inside MetaMask, enabling MetaMask login.
 5. Your wallet addresses are stored in your Hive account metadata, so other Hive apps can show them too (see the [profile tokens format](/developers/wallets/#profile-tokens-format)).
 
-After linking, you can **send BTC, ETH, BNB and SOL** directly from your wallet page. MetaMask handles signing.
+After linking, log in to Ecency with MetaMask to **send BTC, ETH, BNB and SOL** directly from your wallet page. MetaMask handles signing.
 
 ### Watch Wallet (view-only)
 
@@ -47,12 +47,12 @@ An address saved by mistake can't send anything: a view-only address shows its b
 
 ## Sending transfers
 
-Transfer support requires MetaMask-linked wallets. From your wallet page:
+Sending needs a MetaMask-linked wallet and an Ecency login with MetaMask. From your wallet page:
 
 1. Navigate to the token page (e.g., **/@you/wallet/eth**).
 2. Click **Send**.
 3. Enter the recipient address and amount.
-4. Review the transaction details and estimated network fee.
+4. Review the transaction details. For ETH and BNB, Ecency shows an estimated network fee. For BTC, MetaMask sets the fee when you confirm.
 5. Click **Confirm with MetaMask**. MetaMask shows its signing popup.
 6. Once confirmed, the transaction is broadcast to the network.
 
