@@ -10,7 +10,7 @@ The `@ecency/sdk/wallets` entry point is the wallet layer of the Ecency web app.
 
 - Asset queries for Hive (HIVE, HP, HBD), Hive Engine tokens and Ecency Points, re-exported from the SDK.
 - Token price and token list queries.
-- External chain balances (BTC, ETH, BNB, SOL) and MetaMask transfers for ETH, BNB and SOL.
+- External chain balances (BTC, ETH, BNB, SOL) and MetaMask transfers for ETH, BNB, SOL and BTC (BTC from SDK 2.9.0).
 - MetaMask multichain discovery and Hive Snap helpers.
 - Hive key derivation from a BIP44 seed or a master password.
 - Helpers to save linked wallet addresses to the Hive profile.
@@ -57,7 +57,7 @@ Configure the SDK first (at least `ConfigManager.setQueryClient`), as described 
 
 | Currency | Balance query | Transfer via MetaMask | How it signs |
 |---|:---:|:---:|---|
-| BTC | Yes | No | |
+| BTC | Yes | Yes (SDK 2.9.0+) | MetaMask Bitcoin `sendTransfer` |
 | ETH | Yes | Yes | `eth_sendTransaction` |
 | BNB | Yes | Yes | `eth_sendTransaction` with chain switch |
 | SOL | Yes | Yes | Wallet Standard `solana:signAndSendTransaction` |
@@ -153,9 +153,9 @@ const hiveKeys = await getHivePublicKeys();
 
 Related helpers: `fetchMultichainAddresses()` and `fetchEvmAddress()`.
 
-## Sending ETH, BNB or SOL
+## Sending ETH, BNB, SOL or BTC
 
-`useExternalTransfer(currency)` is a mutation that signs with MetaMask. It accepts `ETH`, `BNB` or `SOL`.
+`useExternalTransfer(currency)` is a mutation that signs with MetaMask. It accepts `ETH`, `BNB`, `SOL` or `BTC` (`BTC` from SDK 2.9.0).
 
 ```tsx
 import { useExternalTransfer, EcencyWalletCurrency } from "@ecency/sdk/wallets";
@@ -182,7 +182,7 @@ Payload fields:
 |---|---|
 | `to` | Recipient address |
 | `amount` | Amount as a decimal string |
-| `expectedFrom` | EVM only, optional. The address the user linked. If the active MetaMask account is a different address, the send is blocked so funds never leave the wrong account. |
+| `expectedFrom` | Optional. EVM, BTC (SDK 2.9.0+) and SOL (SDK 2.10.0+). The address the user linked, so funds never leave the wrong account. EVM and BTC block the send when the active MetaMask account is a different address. SOL sends from that address when MetaMask holds it, and blocks the send when it doesn't. |
 
 The result is `{ txHash, currency }`. On success, cached external balances are invalidated.
 
@@ -192,8 +192,8 @@ The result is `{ txHash, currency }`. On success, cached external balances are i
 </Aside>
 
 Lower-level helpers: `sendEvmTransfer(to, amountWei, currency, expectedFrom?)`, `ensureEvmChain`,
-`estimateEvmGas`, `parseToWei`, `formatWei`, `getEvmChainConfig`, `getEvmExplorerUrl`, `sendSolTransfer(to, amountSol)`,
-`parseToLamports`, `formatLamports` and `getSolExplorerUrl`.
+`estimateEvmGas`, `parseToWei`, `formatWei`, `getEvmChainConfig`, `getEvmExplorerUrl`, `sendSolTransfer(to, amountSol, expectedFrom?)` (`expectedFrom` from SDK 2.10.0),
+`parseToLamports`, `formatLamports`, `getSolExplorerUrl` and, from SDK 2.9.0, `sendBtcTransfer(to, amountBtc, expectedFrom?)`.
 
 ## Hive key derivation
 

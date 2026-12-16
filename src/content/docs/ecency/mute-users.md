@@ -17,7 +17,7 @@ A mute is saved on the Hive blockchain as part of your follow list. Keep in mind
 - **It replaces a follow.** Hive keeps one relationship per account, so muting someone also unfollows them. Following a muted account unmutes it.
 - **It needs a transaction.** Like following, muting is signed with your posting authority and uses a small amount of [Resource Credits](/hive/resource-credits/).
 
-Because a mute is public, the other person may find out. Ecency can show them a notification that you muted them, in the same way it shows new followers. They can still see and reply to your content: muting only changes what you see.
+Because a mute is public, the other person may find out. Ecency can show them a notification that you muted them (**yourname ignored you**), in the same way it shows new followers. They can still see and reply to your content: muting only changes what you see.
 
 ## What muted content looks like
 

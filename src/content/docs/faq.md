@@ -60,7 +60,15 @@ Look it up in [Common errors and fixes](/common/errors/), which lists Ecency and
 
 ### Where can I get help?
 
-Ask in the [Ecency Town Square chat](https://ecency.com/chats/hive-125125/channel), where the team and community answer questions. These docs and this FAQ cover most common topics.
+Ask in the [Ecency Town Square chat](https://ecency.com/chats/hive-125125/channel), where the team and community answer questions, or message [Esie](/ecency/esie/), Ecency's AI helper, who can pass your question to the team. These docs and this FAQ cover most common topics.
+
+### Does Ecency have a Discord server?
+
+Yes, at [discord.me/ecency](https://discord.me/ecency). For faster support, use the chat inside Ecency: the [Town Square chat](https://ecency.com/chats/hive-125125/channel) or [Esie](/ecency/esie/).
+
+### Why does the Ecency logo look different today?
+
+Around some celebrations, such as New Year, Christmas or Black Friday, the logo on the web wears a special look for a few days, then goes back. Which celebrations you see depends on your region and language. In the mobile app, the app icon can do the same: see **App icon** in [Settings](/ecency/settings/#app-icon).
 
 ## Accounts and security
 
@@ -97,6 +105,8 @@ Share a signup link like `https://ecency.com/signup?referral=USERNAME`. When som
 ### What if my tokens are stolen or sent to the wrong account?
 
 Blockchain transactions can't be reversed. Funds in Hive Power or savings are better protected, because withdrawing them takes time.
+
+Only the receiving account can send funds back. If you sent HIVE, HBD or Hive Power to an Ecency account by mistake, message [Esie](/ecency/esie/) in Ecency chat with the transaction ID and ask to be passed to the team. The team reviews each case.
 
 ### How can I recover a lost account?
 
