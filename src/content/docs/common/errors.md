@@ -41,7 +41,7 @@ The post's votes add up to more than zero (net positive votes), so Hive doesn't 
 
 ### My post or comment is greyed out or hidden
 
-Ecency hides content behind a warning when community moderators muted it, when it was heavily downvoted, or when the author's reputation is below zero (on the web **Author of this content has low reputation.**, in the mobile app **Content from a low reputation account**). Readers can still reveal it. Posts from accounts you muted yourself are left out of your feeds instead. See [Mute users](/ecency/mute-users/) and [Reputation](/common/reputation/).
+Ecency hides content behind a warning when community moderators muted it, when it was heavily downvoted, or when the author's reputation is below zero (on the web, **Author of this content has low reputation.**). Readers can still reveal it. Posts from accounts you muted yourself are left out of your feeds instead. See [Mute users](/ecency/mute-users/) and [Reputation](/common/reputation/).
 
 ### "This post is from a low-reputation account and contains an unverified outbound link."
 
