@@ -6,7 +6,7 @@ description: Manage ETH, BNB, SOL and BTC wallets alongside your Hive balances i
 import Screenshot from "../../../../components/visuals/Screenshot.astro";
 import shotSetupExternalWallets from "../../../../assets/screens/setup-external-wallets.webp";
 
-Ecency supports external wallets for **BTC**, **ETH**, **BNB** and **SOL** so you can monitor balances next to your Hive assets. Sending transfers works for ETH, BNB and SOL; BTC transfers are coming soon.
+Ecency supports external wallets for **BTC**, **ETH**, **BNB** and **SOL** so you can monitor balances next to your Hive assets. Sending transfers works for all four once MetaMask is linked.
 
 > **What changed:** Ecency previously supported TRON, TON and APT wallets and used seed phrases to generate addresses. The wallet system now uses **MetaMask** for address discovery, key management and transaction signing. If you have funds in a wallet created with a seed phrase, see the [seed phrase migration guide](/guides/seed-phrase-migration/) to move them to an external wallet.
 
@@ -27,7 +27,7 @@ There are two ways to add external wallet addresses to your Ecency account:
 4. The Hive Snap is installed to derive Hive keys inside MetaMask, enabling MetaMask login.
 5. Your wallet addresses are stored in your Hive account metadata, so other Hive apps can show them too (see the [profile tokens format](/developers/wallets/#profile-tokens-format)).
 
-After linking, you can **send ETH, BNB and SOL** directly from your wallet page. MetaMask handles signing.
+After linking, you can **send BTC, ETH, BNB and SOL** directly from your wallet page. MetaMask handles signing.
 
 ### Watch Wallet (view-only)
 
@@ -38,7 +38,7 @@ After linking, you can **send ETH, BNB and SOL** directly from your wallet page.
 
 ### Hide, change or remove an address
 
-An address saved by mistake can't send anything: a view-only address only shows a balance. Saved addresses live in your Hive account metadata and can't be deleted from Ecency, but you can hide or replace them:
+An address saved by mistake can't send anything: a view-only address shows its balance and its address for receiving, but Ecency can't send from it. Saved addresses live in your Hive account metadata and can't be deleted from Ecency, but you can hide or replace them:
 
 - **Hide it:** open your **Wallet**, click **Manage tokens**, untick the chain (for example BTC) and click **Save**. It no longer shows in your wallet. In the mobile app, tap the adjust (sliders) button on the Wallet tab and remove the chain from the selected tokens. Hiding only changes your own wallet view: people sending you a transfer or tip on Ecency can still pick that address. To stop payments going to a wrong address, change it.
 - **Change it:** go to [ecency.com/wallet/setup-external](https://ecency.com/wallet/setup-external), choose **Watch Wallet** and enter the correct address for that chain. It replaces the old one.
@@ -61,7 +61,7 @@ Transfer support requires MetaMask-linked wallets. From your wallet page:
 | **ETH** | Yes | MetaMask `eth_sendTransaction` |
 | **BNB** | Yes | MetaMask `eth_sendTransaction` + chain switch |
 | **SOL** | Yes | MetaMask Wallet Standard |
-| **BTC** | Coming soon | Not yet available |
+| **BTC** | Yes | MetaMask Bitcoin `sendTransfer` |
 
 > **Watch-only wallets** do not support transfers. You need to link MetaMask to send tokens.
 
