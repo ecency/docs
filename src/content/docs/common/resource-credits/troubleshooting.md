@@ -13,12 +13,15 @@ Resource Credits (RC) power every Hive transaction. When they run low, you may b
 
 Ecency also shows a warning next to the publish, comment and vote buttons when your RC is probably too low for that action to go through.
 
+The RC level is a percentage of your own maximum, not an amount. A new account with little Hive Power can show 100% and still not have enough RC for a post. Trust the estimate on the **Resource Credits** panel: 0 posts means the pool is too small to post. See [RC is 100% but I still can't post](/hive/resource-credits/#rc-is-100-but-i-still-cant-post).
+
 ## Fast ways to restore RC
 
 - **Top up RC with Points**: a short-term RC boost for your own account. See below.
 - **Power up** some HIVE to increase your RC. See [power up and down](/guides/power-up-down/).
 - Use **[Boost+](/ecency/boost-and-promote/)** to get a temporary Hive Power delegation with Points, which also adds RC.
 - Ask a friend to **delegate RC or Hive Power** to your account. See [delegate RC](/guides/delegate-rc/) and [delegate HP](/guides/delegate-hp/).
+- Ask the Ecency team: message [Esie](/ecency/esie/) in Ecency chat and ask to be passed to the team.
 - Wait: RC refills by about **20% per day**, fully in about 5 days.
 
 ## RC top-up with Points

@@ -21,9 +21,12 @@ Powering up turns your **liquid HIVE** into **Hive Power**. It happens instantly
 1. Open your **Wallet** on the web or in the mobile app.
 2. Select **HIVE** and choose **Power Up**.
 3. Enter the amount of HIVE you want to stake.
-4. Confirm with your **active key**.
+4. Check the **To** account. It is your own account unless you change it.
+5. Confirm with your **active key**.
 
 Your HIVE is now staked. You can't withdraw it instantly; you need to power down.
+
+**Powering up to another account gives that Hive Power away.** It belongs to the receiving account, and only that account can power it down. You can't power it down or take it back yourself. If you did this by mistake, ask the owner of that account to send it back. If it went to an Ecency account, message [Esie](/ecency/esie/) in Ecency chat with the transaction ID and ask to be passed to the team.
 
 ## Power down
 

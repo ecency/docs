@@ -41,7 +41,11 @@ The post's votes add up to more than zero (net positive votes), so Hive doesn't 
 
 ### My post or comment is greyed out or hidden
 
-Ecency hides content behind a warning when community moderators muted it, when the author has a low reputation (for example **Author of this content has low reputation.** or **Low reputation account with an unverified outbound link**), or when you muted the author. Readers can still reveal it. See [Mute users](/ecency/mute-users/) and [Reputation](/common/reputation/).
+Ecency hides content behind a warning when community moderators muted it, when the author's reputation is below zero (**Author of this content has low reputation.**), or when you muted the author. Readers can still reveal it. See [Mute users](/ecency/mute-users/) and [Reputation](/common/reputation/).
+
+### "This post is from a low-reputation account and contains an unverified outbound link."
+
+This banner shows on a post when the author's reputation is below 30 and the post links to an outside website. The post itself stays visible. To remove the banner, edit the post and take out the external link, or keep building reputation until it reaches 30. See [Reputation](/common/reputation/#why-does-my-post-show-a-warning-about-an-outbound-link).
 
 ### The payout amount is crossed out
 

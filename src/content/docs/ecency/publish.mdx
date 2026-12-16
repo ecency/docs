@@ -17,11 +17,13 @@ The Ecency **Publish** page at [ecency.com/publish](https://ecency.com/publish) 
 - Drag and drop images into the editor, or use the **Image** button to upload from your device, pick from your gallery, or add an image by link.
 - Use the **GIF** button to search for a GIF and **Emoji** to add emoji.
 - To create images with AI, use the **AI Image** button. See [AI images](/ecency/ai-images/).
+- Uploaded images are stored on Ecency's image hosting, not on IPFS. The long code in an image link is a fingerprint (hash) of the file.
 
 ### Videos
 
 - **Upload a video:** use the **Video** button and choose **Upload and paste**. Your video is uploaded to 3Speak and embedded in the post. You can also record a clip with your camera.
-- **Add a video by link:** paste a YouTube, 3Speak, Twitch or Vimeo link and it is embedded automatically. Other videos can be added as a regular link.
+- **Add a video by link:** paste a YouTube, 3Speak, Twitch or Vimeo link and it is embedded automatically.
+- **Other embeds:** links from a fixed list of providers also become embeds, including other video sites such as Rumble and Odysee, Spotify and SoundCloud audio, and posts on X. Links to any other site stay plain links, and iframes from other sites are removed. See the full list in [Supported embeds](/developers/render-helper/#supported-embeds).
 - **Video or Short:** when you upload, choose **Video** or **Short** under **Video type**. Waves videos are always Shorts.
 - **Limits:** a video can be up to 1 GB. In the mobile app (**Add Video**, **Record Video** or **Choose from Library**), Shorts can be up to 60 seconds and a post can have one video.
 - **Rewards:** posts with a 3Speak video include an 11% beneficiary for `threespeakfund`, which pays for 3Speak's video hosting.
@@ -112,7 +114,7 @@ Open the menu in the editor's top bar for more settings.
 ### Rewards and beneficiaries
 
 - **Reward settings:** choose how your post rewards are paid out. See [Reward options](#reward-options) below.
-- **Beneficiaries:** share part of your post rewards with other accounts. See [Custom beneficiary](/hive/custom-beneficiary/).
+- **Beneficiaries:** share part of your post rewards with other accounts. See [Custom beneficiary](/hive/custom-beneficiary/). Set them before you publish: Hive doesn't allow adding or changing beneficiaries on a post that is already published, and editing the post doesn't change them.
 - **Support Ecency:** on the final step you may see a chip that says **Add 5% beneficiary to support Ecency**. Click it to add @ecency as a beneficiary, or ignore it. You can set a default in your settings.
 
 Some communities ask for a share of post rewards. If a community asks for 25% or more, you'll see a notice before you publish.
